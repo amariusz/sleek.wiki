@@ -80,7 +80,7 @@ Completing this item on 2021-07-13 results in:
 
 # Other terms and GTD 
 
-In some places "visibility threshold date" / `t` may be referred to as 'start date' or 'tickler date'. This is somewhat inaccurate:
+In some places 'visibility threshold date' / `t` may be referred to as 'start date' or 'tickler date'. This is somewhat inaccurate:
 * "start date" (or "do date" or "schedule date") imply a "day-specific action" (using GTD vocabulary - things you need to do sometime on a certain day, but not necessarily at a specific time)
 * "tickler" imply a "day-specific information" (using GTD vocabulary - information that may be useful on a certain date)
 
