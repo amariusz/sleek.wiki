@@ -41,13 +41,13 @@ Note however that other todo.txt tools may have this logic implemented different
 
 For strict mode recurrence interval is added to due and threshold dates. 
 
-Example: "taxes submission is due 30th April each year, item should become visible one month earlier"
+Example: "_taxes submission is due on 30th April each year, item should become visible one month in advance_"
 
-Completing following item 
+Translates into
 
     2021-01-01 taxes are due in a month t:2021-03-30 due:2021-04-30 rec:+1y
 
-results in:
+Completing this item on 2021-04-15 results in:
 
 ```
     x 2021-04-15 2021-01-01 taxes are due in a month t:2021-03-30 due:2021-04-30 rec:+1y
@@ -57,19 +57,20 @@ results in:
 
 ### Non-strict mode
 
-Whereas for non-strict mode there's some intricacy:
+For non-strict mode there's some intricacy:
 * `due` and `t` are first used to calculate number of days between the date task should appear on the list and the date it's due
 * `due` is incremented by recurrence interval
 * `t` is updated with value that preserves initial window between `t` and `due`
 
-Example: "Home plants need watering about once a week. They would probably rot if they were watered too often - 4 days seems like a safe interval. It's likely that they would start to wither after 2 weeks without water."
+Example: "_Home plants need watering about once a week. They would probably rot if they were watered too often - 4 days seems like a safe interval. It's likely that they would start to wither after 2 weeks without water._"
+
 In other words, there's 10 day watering window and I'd like to schedule next due date with 2 week interval.
 
-Completing following item 
+Translated into todo.txt entry
 
     2021-07-05 Water plants @home +quick due:2021-07-19 t:2021-07-09 rec:14d
 
-results in:
+Completing this item on 2021-07-13 results in:
 
 ```
     x 2021-07-13 2021-07-05 Water plants @home +quick due:2021-07-19 t:2021-07-09 rec:14d
