@@ -2,7 +2,7 @@
 
 Todo.txt [format](https://github.com/todotxt/todo.txt) does not specify standard way of deferring tasks. However many todo.txt tools support this functionality as an extension relying on `t` attribute. [Simpletask](https://github.com/mpcjanssen/simpletask-android) and [topydo](https://github.com/topydo/topydo) may serve here as examples.
 
-`t` abbreviation comes probably from 'visibility _threshold_ date'. It's purpose is to keep entries hidden until a specified date in the future. 
+Abbreviation `t` comes probably from 'visibility _threshold_ date'. It's purpose is to keep entries hidden until a specified date in the future. 
 
 Defer date may be [defined](https://support.omnigroup.com/documentation/omnifocus/mac/3.11/en/glossary/#glossary) as "a date assigned to an item that you don’t want to (or can’t) consider for completion until later".
 
