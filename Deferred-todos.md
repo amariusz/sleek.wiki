@@ -35,8 +35,8 @@ You can also define _strict recurrence_ in which case interval is added to assig
 
 ## Recurrence with due dates
 
-Sleek allows combining defer dates with due dates. _strict_ and _non-strict_ cases are deliberately handled differently.
-Note however that other todo.txt tools may have this logic implemented differently or not implemented at all.
+_Sleek_ allows combining defer dates with due dates. _strict_ and _non-strict_ cases are deliberately handled differently.
+Note however that other _todo.txt_ tools may have this logic implemented differently or not implemented at all.
 
 ### Strict-mode
 
@@ -81,7 +81,7 @@ Completing this item on 2021-07-13 results in:
 
 # Other terms and GTD 
 
-In some places "visibility threshold date" / `t` may be referred to as "start date" or "tickler date". This is somewhat inaccurate:
+In some places _visibility threshold date_ / `t` may be referred to as _start date_ or _tickler date_. This is somewhat inaccurate:
 * _start date_,  _do date_ or _schedule date_ imply a "day-specific action" (using GTD vocabulary - _things you need to do sometime on a certain day, but not necessarily at a specific time_)
 * _tickler_ implies a 'day-specific information' (using GTD vocabulary - _information that may be useful on a certain date_)
 
