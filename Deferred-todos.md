@@ -1,0 +1,89 @@
+# Overview
+
+Todo.txt [format](https://github.com/todotxt/todo.txt) does not specify standard way of deferring tasks. However many todo.txt tools support this functionality as an extension relying on `t` attribute. [Simpletask](https://github.com/mpcjanssen/simpletask-android) and [topydo](https://github.com/topydo/topydo) may serve here as examples.
+
+`t` abbreviation comes probably from 'visibility _threshold_ date'. It's purpose is to keep entries hidden until a specified date in the future. It may be [defined](https://support.omnigroup.com/documentation/omnifocus/mac/3.11/en/glossary/#glossary) as
+
+    defer date - a date assigned to an item that you don’t want to (or can’t) consider for completion until later.
+
+# Examples
+
+## One-offs
+
+Deferred items may be used for one-off tasks or reminders to keep things off your mind. They may give you nudge of attention well in advance of any due dates.
+
+    2021-07-12 decide about changing insurance company t:2021-09-15
+    2021-07-12 consider: starting project XYZ t:2021-07-25
+
+## Recurrence
+
+Similarly to due dates, deferred items may specify recurrence intervals. (See [Recurring-todos]((Recurring-todos.md) for information about `rec:` syntax). It helps you automate maintenance of items in your system that that reoccur in your life on some regular basis.
+
+By default _non-strict recurrence_ is used meaning that recurrence interval is added to the date of completion. 
+
+Repeated items may pop-up frequently helping you create habits or infrequently keeping your list clean from items that are only occasionally relevant.
+
+    2021-07-12 Perform morning routine t:2021-07-13 rec:1d
+    2021-07-12 Water plants t:2021-07-19 rec:7d
+    2021-07-12 Get Car Inspected t:2022-06-01 rec:18m
+
+You can also define _strict recurrence_ in which case interval is added to assigned date.
+
+    2021-07-12 perform weekly review t:2021-07-16 rec:+7w
+    2021-07-12 Renew car insurance t:2021-05-15 rec:+1y
+
+## Recurrence with due dates
+
+Sleek allows combining defer dates with due dates. _strict_ and _non-strict_ cases are deliberately handled differently.
+Note however that other todo.txt tools may have this logic implemented differently or not implemented at all.
+
+### Strict-mode
+
+For strict mode recurrence interval is added to due and threshold dates. 
+
+Example: "taxes submission is due 30th April each year, item should become visible one month earlier"
+
+Completing following item 
+
+    2021-01-01 taxes are due in a month t:2021-03-30 due:2021-04-30 rec:+1y
+
+results in:
+
+```
+    x 2021-04-15 2021-01-01 taxes are due in a month t:2021-03-30 due:2021-04-30 rec:+1y
+    2021-04-15 taxes are due in a month t:2022-03-30 due:2022-04-30 rec:+1y
+
+```
+
+### Non-strict mode
+
+Whereas for non-strict mode there's some intricacy:
+* `due` and `t` are first used to calculate number of days between the date task should appear on the list and the date it's due
+* `due` is incremented by recurrence interval
+* `t` is updated with value that preserves initial window between `t` and `due`
+
+Example: "Home plants need watering about once a week. They would probably rot if they were watered too often - 4 days seems like a safe interval. It's likely that they would start to wither after 2 weeks without water."
+In other words, there's 10 day watering window and I'd like to schedule next due date with 2 week interval.
+
+Completing following item 
+
+    2021-07-05 Water plants @home +quick due:2021-07-19 t:2021-07-09 rec:14d
+
+results in:
+
+```
+    x 2021-07-13 2021-07-05 Water plants @home +quick due:2021-07-19 t:2021-07-09 rec:14d
+    2021-07-13 Water plants @home +quick due:2021-07-27 t:2021-07-17 rec:14d
+```
+
+
+# Other terms and GTD 
+
+In some places "visibility threshold date" / `t` may be referred to as 'start date' or 'tickler date'. This is somewhat inaccurate:
+* "start date" (or "do date" or "schedule date") imply a "day-specific action" (using GTD vocabulary - things you need to do sometime on a certain day, but not necessarily at a specific time)
+* "tickler" imply a "day-specific information" (using GTD vocabulary - information that may be useful on a certain date)
+
+It may well happen that deferred item gets completed the same it was deferred to ("do date"), or that information was "consumed" and removed from the list ("tickler") on that date. Similarly "visibility threshold date" may coincide with "due date", but all concepts are different. Deferred item may stay visible on the list for multipledays until eventually it get's completed/further deferred or deleted.
+
+Deferred items are quite versatile meaning they may be a good fit for entries that would otherwise live in other parts of GTD system - calendar, tickler, someday/maybe, next actions context lists, project list and checklists. 
+
