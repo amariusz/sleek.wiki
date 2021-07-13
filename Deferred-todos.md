@@ -17,7 +17,7 @@ Deferred items may be used for one-off tasks or reminders to keep things off you
 
 ## Recurrence
 
-Similarly to due dates, deferred items may specify recurrence intervals. (See [Recurring-todos]((Recurring-todos.md) for information about `rec:` syntax). It helps you automate maintenance of items in your system that that reoccur in your life on some regular basis.
+Similarly to due dates, deferred items may specify recurrence intervals. (See [Recurring-todos](Recurring-todos.md) for `rec:` syntax). It helps you automate maintenance of items in your system that that reoccur in your life on some regular basis.
 
 By default _non-strict recurrence_ is used meaning that recurrence interval is added to the date of completion. 
 
