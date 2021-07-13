@@ -1,8 +1,9 @@
+
 # Overview
 
 Todo.txt [format](https://github.com/todotxt/todo.txt) does not specify standard way of deferring tasks. However many todo.txt tools support this functionality as an extension relying on `t` attribute. [Simpletask](https://github.com/mpcjanssen/simpletask-android) and [topydo](https://github.com/topydo/topydo) may serve here as examples.
 
-Abbreviation `t` comes probably from 'visibility _threshold_ date'. It's purpose is to keep entries hidden until a specified date in the future. 
+Abbreviation `t` comes probably from _visibility __threshold__ date_. It's purpose is to keep entries hidden until a specified date in the future. 
 
 Defer date may be [defined](https://support.omnigroup.com/documentation/omnifocus/mac/3.11/en/glossary/#glossary) as _a date assigned to an item that you don’t want to (or can’t) consider for completion until later_.
 
@@ -80,11 +81,11 @@ Completing this item on 2021-07-13 results in:
 
 # Other terms and GTD 
 
-In some places 'visibility threshold date' / `t` may be referred to as 'start date' or 'tickler date'. This is somewhat inaccurate:
-* "start date" (or "do date" or "schedule date") imply a "day-specific action" (using GTD vocabulary - things you need to do sometime on a certain day, but not necessarily at a specific time)
-* "tickler" imply a "day-specific information" (using GTD vocabulary - information that may be useful on a certain date)
+In some places "visibility threshold date" / `t` may be referred to as "start date" or "tickler date". This is somewhat inaccurate:
+* _start date_,  _do date_ or _schedule date_ imply a "day-specific action" (using GTD vocabulary - _things you need to do sometime on a certain day, but not necessarily at a specific time_)
+* _tickler_ implies a 'day-specific information' (using GTD vocabulary - _information that may be useful on a certain date_)
 
-It may well happen that deferred item gets completed the same it was deferred to ("do date"), or that information was "consumed" and removed from the list ("tickler") on that date. Similarly "visibility threshold date" may coincide with "due date", but all concepts are different. Deferred item may stay visible on the list for multipledays until eventually it get's completed/further deferred or deleted.
+It may well happen that deferred item gets completed (_do date_) the same day it was deferred to, or that information was "consumed"  (_tickler_) and removed from the list on that date. Similarly _visibility threshold date_ / _defer date_ may coincide with _due date_, but those concepts are different. Deferred item may stay visible on the list for multipledays until eventually it get's completed/further deferred or deleted.
 
 Deferred items are quite versatile meaning they may be a good fit for entries that would otherwise live in other parts of GTD system - calendar, tickler, someday/maybe, next actions context lists, project list and checklists. 
 
