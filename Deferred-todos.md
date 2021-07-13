@@ -29,7 +29,7 @@ Repeated items may pop-up frequently helping you create habits or infrequently k
 
 You can also define _strict recurrence_ in which case interval is added to assigned date.
 
-    2021-07-12 perform weekly review t:2021-07-16 rec:+7w
+    2021-07-12 perform weekly review t:2021-07-16 rec:+7d
     2021-07-12 Renew car insurance t:2021-05-15 rec:+1y
 
 ## Recurrence with due dates
